@@ -1,0 +1,68 @@
+{
+  "name": "db-diagram",
+  "displayName": "DB Diagram",
+  "description": "Draws an entity-relationship diagram of your database from the SQL migrations and ORM models on your current branch, with relationship, index and read/write insights.",
+  "version": "0.5.1",
+  "publisher": "aryanshende",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aryan-Shende/db-diagram"
+  },
+  "bugs": {
+    "url": "https://github.com/Aryan-Shende/db-diagram/issues"
+  },
+  "homepage": "https://github.com/Aryan-Shende/db-diagram#readme",
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#1b2431",
+    "theme": "dark"
+  },
+  "categories": [
+    "Visualization",
+    "Other"
+  ],
+  "keywords": [
+    "database",
+    "schema",
+    "erd",
+    "er diagram",
+    "sql",
+    "prisma",
+    "typeorm",
+    "sequelize",
+    "drizzle",
+    "jpa",
+    "hibernate",
+    "django",
+    "sqlalchemy",
+    "gorm",
+    "rails",
+    "diesel",
+    "antigravity"
+  ],
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "dbDiagram.show",
+        "title": "DB Diagram: Show",
+        "icon": "$(database)"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "dbDiagram.show",
+          "group": "navigation"
+        }
+      ]
+    }
+  }
+}
